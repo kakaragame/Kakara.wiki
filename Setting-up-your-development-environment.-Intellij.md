@@ -2,11 +2,12 @@
 1. Java 11 JDK installed
 2. Intellij
 3. Patience. 
-# Creating and setting the project. [Without using `mvn install`]
-It is highly recommended you do not do it this way.
+# Creating and setting the project.
 1. Create a new project cloning Kakara. 
 2. Add a new remote inside the git setting for the original Kakara project. This will allow you to reset your code easily. 
-# Setting up the Client 
+# Setting up the Client [Recommended Way]
+# Setting up the Client [Without using `mvn install`]
+It is highly recommended you do not do it this way.
 1. inside the client module create a new folder called `test`.
 2. Create a new Run Configuration.
    1. Go to `Run > Edit Configuration(s)`.
